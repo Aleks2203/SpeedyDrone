@@ -8,16 +8,16 @@ This project is an FPV-style drone, taking inspiration from the Guinness World R
 * Propellers: 4x Gemfan Hurricane 4" 4023 Tri-Blade
 * Motors: 4x BetaFPV 1805 1550KV
 * Battery: HRB 4S 1800mAh 50C LiPo (14.8V nominal, XT60)
-* Battery dimensions: 105 x 34 x 26mm (verify against the actual pack)
-* Battery weight: 185g (manufacturer-listed specification; verify actual pack)
+* Battery dimensions: 105 x 34 x 26mm (manufacturer-listed; verify actual pack)
+* Battery weight: 185g (manufacturer-listed; verify actual pack)
 * Battery energy: 26.64Wh nominal
 * Battery full-charge voltage: 16.8V
-* Recommended charge rate: 0.5C–1C (0.9–1.8A, subject to the label/manual supplied with the pack)
+* Manufacturer-suggested charge rate: 0.5C–1C (0.9–1.8A)
 * FC: F4 V3S PLUS
 * ESC: 55A SpeedyBee 4-in-1
 * Rx Tx: FlySky FS-i6 + FS-iA6B
 * Fuselage: Custom 3D Printed Modular Design
-* Weight: To be re-measured with the updated battery installed
+* Estimated all-up weight: approximately 461g (provisional calculation; must be measured)
 
 ### Dimensions:
 * Fuselage Length: 230mm
@@ -25,7 +25,7 @@ This project is an FPV-style drone, taking inspiration from the Guinness World R
 * Fuselage Width: 80mm
 * Arm Length: 77mm
 * Prop Diameter: 4" (100mm)
-* CoG: 67% from the front
+* CoG: 67% from the front (recheck after battery installation)
 
 ## BOM (Shipping Not Applicable):
 * 1550KV 1805 BetaFPV Motors - $41 ($21 on sale) -- BetaFPV
@@ -38,6 +38,11 @@ This project is an FPV-style drone, taking inspiration from the Guinness World R
 * 3D Printed Fuselage - $5 (filament)
 
 Total: To be recalculated once the final battery price is confirmed.
+
+## Performance Estimates:
+* Previous speed objective: 80–100km/h; not yet measured or validated.
+* Flight endurance: not yet measured. Battery capacity alone is insufficient to predict flight time accurately; actual average electrical power and usable battery capacity are required.
+* The larger battery increases nominal energy to 26.64Wh, but its additional mass changes the aircraft's power requirement. Do not assume flight time increases in direct proportion to capacity.
 
 ## Design Goals:
 * Modular three-piece fuselage
@@ -64,4 +69,4 @@ Total: To be recalculated once the final battery price is confirmed.
 * Additional Flight Optimisation
 
 ## Battery Fitment Note:
-The updated HRB pack is longer than the previously specified 850mAh pack. Confirm the actual battery dimensions and check clearance in the fuselage and battery mount before installation. Re-measure the completed aircraft's all-up weight and centre of gravity after fitting it.
+The HRB pack is substantially longer than the previously specified 850mAh pack. Confirm the actual battery dimensions and check clearance in the fuselage and battery mount before installation. Re-measure the completed aircraft's all-up weight and centre of gravity after fitting it.
