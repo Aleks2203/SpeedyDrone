@@ -1,72 +1,177 @@
-# FPV SpeedyDrone Project
+# ALEON SpeedyDrone — Prototype 1
 
-## Overview:
-This project is an FPV-style drone, taking inspiration from the Guinness World Record holder design. The goal is to design and build a modular, budget-friendly, and high-performance FPV drone inspired by the Guinness World Record speed drone while using readily available and recycled components.
+**Engineering Beyond Convention**  
+**Project status: Pre-procurement — frame redesign required**
 
-## Specifications:
-* Configuration: X-frame
-* Propellers: 4x Gemfan Hurricane 4" 4023 Tri-Blade
-* Motors: 4x BetaFPV 1805 1550KV
-* Battery: HRB 4S 1800mAh 50C LiPo (14.8V nominal, XT60)
-* Battery dimensions: 105 x 34 x 26mm (manufacturer-listed; verify actual pack)
-* Battery weight: 185g (manufacturer-listed; verify actual pack)
-* Battery energy: 26.64Wh nominal
-* Battery full-charge voltage: 16.8V
-* Manufacturer-suggested charge rate: 0.5C–1C (0.9–1.8A)
-* FC: F4 V3S PLUS
-* ESC: 55A SpeedyBee 4-in-1
-* Rx Tx: FlySky FS-i6 + FS-iA6B
-* Fuselage: Custom 3D Printed Modular Design
-* Estimated all-up weight: approximately 461g (provisional calculation; must be measured)
+SpeedyDrone is a speed-focused, distinctive and modular FPV quadcopter developed under the ALEON brand. Rather than adapting a conventional racing frame and styling it afterwards, the project aims to create a recognisable bullet-inspired aircraft with replaceable sections and a custom 3D-printed structure.
 
-### Dimensions:
-* Fuselage Length: 230mm
-* Overall Width: 224mm
-* Fuselage Width: 80mm
-* Arm Length: 77mm
-* Prop Diameter: 4" (100mm)
-* CoG: 67% from the front (recheck after battery installation)
+**Core identity:** Speed · Design · Modularity · Affordability
 
-## BOM (Shipping Not Applicable):
-* 1550KV 1805 BetaFPV Motors - $41 ($21 on sale) -- BetaFPV
-* 55A SpeedyBee 4-in-1 ESC - $50–$76 ($50 if in a stack) -- AliExpress
-* HRB 4S 1800mAh 50C LiPo Battery, XT60 - price to be confirmed
-* F4 V3S PLUS FC - $25–$30 -- AliExpress
-* Gemfan Hurricane 4" 4023 Tri-Blade Propellers - $10 -- AliExpress
-* FlySky FS-i6 + FS-iA6B - $55 -- AliExpress
-* Capacitor - included with ESC if supplied in the package; verify package contents
-* 3D Printed Fuselage - $5 (filament)
+**Commercial targets (aspirational, not validated):**
+- Target selling price: €300
+- Target complete build and packaging cost: €200
+- Target gross difference: €100 per unit, before taxes, sales expenses, labour, warranty and other overheads
 
-Total: To be recalculated once the final battery price is confirmed.
+> **Baseline notice:** This README records the current Prototype 1 direction. It supersedes the earlier 4S X-frame / BetaFPV 1805 / F4 V3S PLUS configuration documented in the previous project baseline. The old CAD/frame is not final and must not be treated as print-ready. No final parts procurement or performance validation has been completed.
 
-## Performance Estimates:
-* Previous speed objective: 80–100km/h; not yet measured or validated.
-* Flight endurance: not yet measured. Battery capacity alone is insufficient to predict flight time accurately; actual average electrical power and usable battery capacity are required.
-* The larger battery increases nominal energy to 26.64Wh, but its additional mass changes the aircraft's power requirement. Do not assume flight time increases in direct proportion to capacity.
+## 1. Design concept
 
-## Design Goals:
-* Modular three-piece fuselage
-* Internal battery placement
-* Low manufacturing cost
-* Easy maintenance
-* Aerodynamic body design
-* Lightweight construction
+The intended aircraft has:
+- A bullet-shaped, streamlined body.
+- Four-motor configuration.
+- Custom modular PETG construction.
+- Replaceable body/frame sections.
+- A distinctive exterior rather than conventional X-frame styling.
+- A design prioritising speed, appearance, serviceability and affordability.
 
-## Project Status:
-* [x] Concept (20.06.26)
-* [x] CAD Modelling Start (21.06.26)
-* [x] CAD Modelling Complete (22.06.26)
-* [ ] Prototype Printed
-* [ ] Electronics Installed
-* [ ] Ground Testing
-* [ ] Maiden Flight
-* [ ] Flight Testing
-* [ ] Project Complete
+The frame is currently being redesigned. Its dimensions, arm/motor arrangement, attachment system and internal component layout remain open.
 
-## Future Improvements:
-* CF-PLA Frame
-* Improved Radio Range
-* Additional Flight Optimisation
+## 2. Proposed electronics and propulsion
 
-## Battery Fitment Note:
-The HRB pack is substantially longer than the previously specified 850mAh pack. Confirm the actual battery dimensions and check clearance in the fuselage and battery mount before installation. Re-measure the completed aircraft's all-up weight and centre of gravity after fitting it.
+| Component | Current proposal | Budget |
+|---|---|---:|
+| Motors | 4 × MAD BSC2306 V1.0, 1750KV, 6S | €47.60 |
+| ESCs | 4 × generic ESCs, stated 40A continuous / 55A burst, 6S-capable | Under €40 total |
+| Flight controller | ESP32-WROOM-32, custom controller | €6.00 |
+| IMU | MPU-series sensor (exact model to confirm) | €5.00 |
+| Battery | CNHL Black Series 6S 1300mAh 130C | €29.90 |
+| Propellers | HQProp Freestyle 5×4.3×3 V2S | €2.90 |
+| Capacitor | 1000µF 35V low-ESR | €1.50 |
+
+### Electrical architecture
+
+- Battery: 6S LiPo, 22.2V nominal and 25.2V fully charged.
+- Four separate ESCs, each connected to its motor.
+- ESP32-WROOM-32 proposed as the custom flight-control processor.
+- MPU-series IMU proposed for orientation sensing and stabilisation.
+- Four motor-control outputs are planned.
+
+The custom controller is not yet implemented or validated. It will require appropriate regulated power, reliable sensor acquisition, receiver input, control-loop processing, motor-output management and failsafe behaviour. Confirm the exact ESC input protocol, voltage compatibility, power distribution, regulator arrangement and electrical protections before assembly. A 35V capacitor rating must also be checked against the actual electrical system and transients.
+
+Cooling is currently considered addressed in the design plan, but should be verified under real operating conditions.
+
+## 3. Frame and materials
+
+**Status: redesign required; no final geometry approved.**
+
+| Parameter | Current plan |
+|---|---|
+| Material | PETG |
+| Manufacturing | 3D printing |
+| Estimated printed frame mass | 200g (unverified target/estimate) |
+| PETG price assumption | €11.42/kg |
+| Estimated filament cost | €2.28 at 200g |
+| Construction | Modular |
+| Shape | Bullet-inspired |
+| Motor layout | Four motors |
+
+The €2.28 is a material-cost estimate based on 200g of filament. It excludes print waste, supports, failed prints, hardware and finishing, and does not establish the final frame mass.
+
+The redesign must resolve:
+1. Overall body length, width and height.
+2. Motor positions and motor-to-motor geometry.
+3. Arm geometry and arm-to-body attachment.
+4. Replaceable sections and mechanical fastening/locking.
+5. Battery location and retention.
+6. ESC, ESP32 and IMU mounting.
+7. Propeller clearance and airflow.
+8. Structural stiffness, durability and vibration isolation.
+
+Do not release the frame for printing or commit to frame-dependent mounting dimensions until the CAD has been checked against the actual selected components.
+
+## 4. Radio system
+
+Two budget levels have been discussed; neither is selected:
+- Budget radio and receiver option: approximately €30.
+- Better radio and receiver option: approximately €60.
+
+Exact transmitter and receiver models, protocol compatibility and failsafe behaviour remain to be confirmed.
+
+## 5. Preliminary bill of materials and budget
+
+| Item | Estimate |
+|---|---:|
+| 4 motors | €47.60 |
+| Battery | €29.90 |
+| Propellers | €2.90 |
+| Capacitor | €1.50 |
+| ESP32 | €6.00 |
+| MPU sensor | €5.00 |
+| PETG frame material (200g assumption) | €2.28 |
+| Four ESCs | Under €40 |
+| Radio + receiver | €30–60 |
+
+**Estimated subtotal before packaging and unlisted extras:**
+- Budget radio: €165.18, assuming €40 ESCs.
+- Better radio: €195.18, assuming €40 ESCs.
+
+These totals are preliminary estimates, not supplier-verified quotations. The better-radio configuration leaves only €4.82 against the €200 complete-cost target if ESCs reach €40, before packaging and any unlisted items. The budget-radio configuration leaves €34.82 on the same assumption.
+
+The current BOM does **not** include a camera or video transmitter (VTX); this is a no-camera build proposal. Confirm the intended operating configuration and applicable radio requirements before any later addition.
+
+## 6. Performance and commercial objectives
+
+| Metric | Current target / status |
+|---|---|
+| Primary objective | Speed-focused design |
+| Battery | 6S |
+| Propeller diameter | 5 inches |
+| Motor KV | 1750KV |
+| Frame | Custom modular PETG |
+| Target retail price | €300 |
+| Target complete cost | €200 |
+| Target gross difference | €100 |
+| Verified top speed | Not measured |
+| Verified flight time | Not measured |
+
+An earlier project baseline mentioned an 80–100km/h objective. It has not been demonstrated and should not be treated as a measured result or guaranteed capability. Flight time and all-up mass are also unknown until the complete aircraft is built and tested.
+
+## 7. Marketing and development strategy
+
+The development journey is intended to be documented under ALEON on:
+- TikTok
+- Instagram Reels
+- YouTube Shorts
+
+Potential content sequence:
+1. Why a different FPV drone is being designed.
+2. Designing the bullet-shaped frame.
+3. Developing the custom ESP32 flight controller.
+4. Printing and assembling Prototype 1.
+5. Ground checks and first flight.
+6. Performance measurement.
+7. Demonstrating modular maintenance and repairs.
+8. Improvements leading to Prototype 2.
+
+Any performance claims should be based on measured results, with test conditions and configuration recorded.
+
+## 8. Development status
+
+- [x] ALEON / SpeedyDrone identity established.
+- [x] Initial electronics architecture selected.
+- [x] Preliminary BOM and budget established.
+- [ ] Redesign frame — **current priority / blocker**.
+- [ ] Verify exact component models, dimensions, compatibility and supplier prices.
+- [ ] Finalise BOM and procurement.
+- [ ] Print and inspect frame.
+- [ ] Install electronics and complete wiring.
+- [ ] Verify controller, sensor, radio, ESC and failsafe operation.
+- [ ] Conduct appropriate ground checks.
+- [ ] First flight and controlled flight testing.
+- [ ] Record measured performance and actual costs.
+- [ ] Prototype 1 review and launch content.
+
+## 9. Immediate next milestone: frame redesign
+
+The next major milestone is a complete frame redesign. The frame is the product's main visual differentiator and a central part of its modularity.
+
+Design the structure around the intended bullet-shaped product, actual component dimensions and maintainability—not a conventional X-frame with cosmetic bodywork added afterwards.
+
+Once the CAD is settled:
+1. Check component fit and service access.
+2. Check propeller clearance and structural integrity.
+3. Recalculate frame mass and material cost.
+4. Update the BOM against verified prices.
+5. Only then proceed to procurement and prototype manufacture.
+
+**Current baseline:** ALEON SpeedyDrone Prototype 1 is in pre-procurement. The proposed 6S electronics and preliminary budget are recorded, but the frame redesign is the immediate blocker. No final frame, completed build, first flight or measured performance is claimed.
