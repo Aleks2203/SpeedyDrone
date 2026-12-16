@@ -1,6 +1,8 @@
 # ALEON SpeedyDrone — Prototype 1
 
 **Engineering Beyond Convention**  
+
+© 2026 ALEON. All rights reserved.
 **Project status: Pre-procurement — frame redesign required**
 
 SpeedyDrone is a speed-focused, distinctive and modular FPV quadcopter developed under the ALEON brand. Rather than adapting a conventional racing frame and styling it afterwards, the project aims to create a recognisable bullet-inspired aircraft with replaceable sections and a custom 3D-printed structure.
@@ -102,10 +104,10 @@ Exact transmitter and receiver models, protocol compatibility and failsafe behav
 | Radio + receiver | €30–60 |
 
 **Estimated subtotal before packaging and unlisted extras:**
-- Budget radio: €165.18, assuming €40 ESCs.
+- Budget radio: €165.18, with €40 ESCs.
 - Better radio: €195.18, assuming €40 ESCs.
 
-These totals are preliminary estimates, not supplier-verified quotations. The better-radio configuration leaves only €4.82 against the €200 complete-cost target if ESCs reach €40, before packaging and any unlisted items. The budget-radio configuration leaves €34.82 on the same assumption.
+These totals are preliminary estimates, not supplier-verified quotations. The better-radio configuration leaves only €4.82 against the €200 complete-cost target with the €40 ESC allocation, before packaging and any unlisted items. The budget-radio configuration leaves €34.82 on the same assumption.
 
 The current BOM does **not** include a camera or video transmitter (VTX); this is a no-camera build proposal. Confirm the intended operating configuration and applicable radio requirements before any later addition.
 
