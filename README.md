@@ -5,8 +5,6 @@
 © 2026 ALEON. All rights reserved.
 **Project status: Pre-procurement — frame redesign required**
 
-© 2026 ALEON. All rights reserved.
-
 SpeedyDrone is a speed-focused, distinctive and modular FPV quadcopter developed under the ALEON brand. Rather than adapting a conventional racing frame and styling it afterwards, the project aims to create a recognisable bullet-inspired aircraft with replaceable sections and a custom 3D-printed structure.
 
 **Core identity:** Speed · Design · Modularity · Affordability
