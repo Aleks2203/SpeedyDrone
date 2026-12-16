@@ -5,6 +5,8 @@
 © 2026 ALEON. All rights reserved.
 **Project status: Pre-procurement — frame redesign required**
 
+© 2026 ALEON. All rights reserved.
+
 SpeedyDrone is a speed-focused, distinctive and modular FPV quadcopter developed under the ALEON brand. Rather than adapting a conventional racing frame and styling it afterwards, the project aims to create a recognisable bullet-inspired aircraft with replaceable sections and a custom 3D-printed structure.
 
 **Core identity:** Speed · Design · Modularity · Affordability
@@ -33,7 +35,7 @@ The frame is currently being redesigned. Its dimensions, arm/motor arrangement, 
 | Component | Current proposal | Budget |
 |---|---|---:|
 | Motors | 4 × MAD BSC2306 V1.0, 1750KV, 6S | €47.60 |
-| ESCs | 4 × generic ESCs, stated 40A continuous / 55A burst, 6S-capable | Under €40 total |
+| ESCs | 4 × generic ESCs, stated 40A continuous / 55A burst, 6S-capable | €40 total (fixed budget) |
 | Flight controller | ESP32-WROOM-32, custom controller | €6.00 |
 | IMU | MPU-series sensor (exact model to confirm) | €5.00 |
 | Battery | CNHL Black Series 6S 1300mAh 130C | €29.90 |
@@ -100,14 +102,14 @@ Exact transmitter and receiver models, protocol compatibility and failsafe behav
 | ESP32 | €6.00 |
 | MPU sensor | €5.00 |
 | PETG frame material (200g assumption) | €2.28 |
-| Four ESCs | Under €40 |
+| Four ESCs | €40 (fixed budget) |
 | Radio + receiver | €30–60 |
 
 **Estimated subtotal before packaging and unlisted extras:**
 - Budget radio: €165.18, with €40 ESCs.
 - Better radio: €195.18, assuming €40 ESCs.
 
-These totals are preliminary estimates, not supplier-verified quotations. The better-radio configuration leaves only €4.82 against the €200 complete-cost target with the €40 ESC allocation, before packaging and any unlisted items. The budget-radio configuration leaves €34.82 on the same assumption.
+The €40 ESC allocation is now fixed in the project budget. Other component prices remain preliminary estimates until verified at procurement. The better-radio configuration leaves only €4.82 against the €200 complete-cost target with the fixed €40 ESC allocation, before packaging and any unlisted items. The budget-radio configuration leaves €34.82 on the same basis.
 
 The current BOM does **not** include a camera or video transmitter (VTX); this is a no-camera build proposal. Confirm the intended operating configuration and applicable radio requirements before any later addition.
 
