@@ -2,6 +2,16 @@
 
 © 2026 ALEON. All rights reserved.
 
+## 17.12.26
+- Consolidated the current ALEON SpeedyDrone P1 project baseline in the README.
+- Replaced older BOM figures with the latest €195.68 preliminary component estimate.
+- Added the 6S 1100mAh battery comparison and clarified that the current component subtotal excludes packaging and other unlisted costs.
+- Added the matte-black outer box, fitted matte-foam interior, silver lettering and camera-edition orange accent packaging direction.
+- Added a dedicated Packaging Specification and set €4.32 as the derived packaging/unlisted-cost allowance needed to preserve the €200 complete-cost target.
+- Recorded the proposed retail editions and clarified outstanding camera-system and charger verification.
+- Kept the frame redesign as the immediate development blocker.
+- Clarified that performance targets are not measured or validated.
+
 ## 16.12.26
 - Updated the SpeedyDrone Prototype 1 baseline to the proposed 6S configuration and bullet-inspired modular frame direction.
 - Locked the budget for the four ESCs at €40 total; updated the README BOM and budget calculations accordingly.
