@@ -10,7 +10,7 @@ This repository contains documentation for multiple ALEON drone projects. Each p
 | Project | Description | Status |
 |---|---|---|
 | [SpeedyDrone P1](README.md) | Bullet-inspired 6S FPV quadcopter | Frame redesign outstanding |
-| [Ж2](Documentation/Zh2.md) | Gesture-controlled mini quadcopter with wearable glove | Early prototype planning |
+| [Ж2](Zh2/README.md) | Gesture-controlled mini quadcopter with wearable glove | Early prototype planning |
 
 Ж2 is a separate product concept, not a P1 variant. Shared repository hosting is for project organisation; its BOM, specifications and development records remain separate.
 
