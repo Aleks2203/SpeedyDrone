@@ -44,12 +44,12 @@ ESP-NOW is the proposed communication method between the glove and aircraft. Pai
 | Index finger pointing | Request a waypoint in the pointing direction | Concept only |
 | Closed fist | Request return-to-home behaviour | Concept only |
 | Open hand | Function undecided | Unassigned |
-| Inverted hand | Originally proposed as a hand-landing command | Deferred; not approved for testing on a person |
+| Inverted hand | Request a hand-landing manoeuvre | Planned gesture concept; implementation and safety assessment outstanding |
 | Sweeping / whipping motion | Request dynamic directional movement | Concept only |
 
 Gesture recognition alone does not provide a reliable world-space position. A pointing-based waypoint requires a defined reference frame, orientation estimation, coordinate transformations and a way to estimate the aircraft's position. Finger angles by themselves are insufficient.
 
-The hand-landing idea is not part of the approved prototype test plan. Any landing behaviour must be developed around a clear, unoccupied landing area and reviewed for safety; the aircraft must not be directed onto a person's hand.
+The inverted-hand gesture is part of Ж2's intended feature concept: it is meant to request a landing on the user's hand. This is a design intention, not a validated capability. The behaviour must not be treated as ready for implementation or testing on a person; safe landing behaviour requires a separate engineering and safety assessment before any real-world use.
 
 ## 4. Preliminary bill of materials
 
