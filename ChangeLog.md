@@ -2,6 +2,13 @@
 
 © 2026 ALEON. All rights reserved.
 
+## 19.12.26
+- Added the ALEON Ж2 gesture-controlled mini quadcopter project to the SpeedyDrone repository as a separate project document.
+- Recorded the proposed aircraft and glove architecture, preliminary BOM, battery comparison, frame mass estimates, mounting concept, procurement status, target pricing and development priorities.
+- Added explicit notes distinguishing estimates from verified measurements and identifying the €64 stated unit cost as unreconciled against the listed BOM and allowances.
+- Documented the hand-landing gesture as deferred and not approved for testing on a person.
+- Added Ж2 to the repository project overview.
+
 ## 17.12.26
 - Consolidated the current ALEON SpeedyDrone P1 project baseline in the README.
 - Replaced older BOM figures with the latest €195.68 preliminary component estimate.
